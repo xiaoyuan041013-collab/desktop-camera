@@ -1,0 +1,4 @@
+interface:
+  display_name: "桌面运镜"
+  short_description: "复用 Codex 启动动画短片的快速推拉、焦点切换和稳定收尾，保留电脑窗口原始比例"
+  default_prompt: "用 $desktop-camera 给这段桌面演示加上 Codex 启动动画短片的运镜，按实际操作安排镜头。"
